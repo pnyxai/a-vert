@@ -5,6 +5,9 @@ output_type: generate_until
 doc_to_text: !function utils.doc_to_text_infilled_story
 doc_to_target: "{{expected_answer}}"
 process_results: !function utils.process_results
+generation_kwargs:
+  max_gen_toks: 25000
+  until: null
 filter_list:
   - name: pass_all
     filter:
